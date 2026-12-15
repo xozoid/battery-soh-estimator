@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv312/
+.ruff_cache/
+.pytest_cache/
+.pio/
+data/.cache/
+data/uconn/rpt_data/
+data/nasa/**/*.mat
+*.weights.npz
+*.keras
+*.h5
+*.ckpt
+.env*
+compile_commands.json

@@ -1,0 +1,13 @@
+{
+  "model": "dense_5x32",
+  "seed": 46,
+  "hyperparameters": {
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0.0001
+  },
+  "validation_macro_mae": 0.01721749849483299,
+  "architecture_file": "dense_5x32.architecture.json",
+  "weights_file": "dense_5x32.weights.npz",
+  "metadata_file": "dense_5x32.json"
+}

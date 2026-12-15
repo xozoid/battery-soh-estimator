@@ -1,0 +1,13 @@
+{
+  "model": "dense_5x8_tanh",
+  "seed": 42,
+  "hyperparameters": {
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0.0001
+  },
+  "validation_macro_mae": 0.016411536132323375,
+  "architecture_file": "dense_5x8_tanh.architecture.json",
+  "weights_file": "dense_5x8_tanh.weights.npz",
+  "metadata_file": "dense_5x8_tanh.json"
+}
